@@ -1298,5 +1298,37 @@
       17
     ],
     "completedAt": "2026-12-13"
+  },
+  {
+    "code": "PTA-2026-053",
+    "image": "https://picsum.photos/seed/passport-art-50/1200/1500",
+    "title": {
+      "pt": "O Cheiro da Minha Infância",
+      "en": "The Scent of My Childhood"
+    },
+    "story": {
+      "pt": "A infância guarda memórias que o tempo jamais consegue apagar.\n\nO perfume das rosas, o cheiro da terra, a delicadeza das flores e o calor do sol sobre a pele.\n\nEra tempo de descobrir o mundo com todos os sentidos, de encontrar grandeza nas pequenas coisas e de transformar cada encontro com a natureza em uma aventura.\n\nCrescer não significa abandonar essa capacidade de encantamento.\n\nExiste uma criança dentro de cada pessoa, esperando que a vida volte a ter perfume, cor e sabor.",
+      "en": "Childhood holds memories that time can never erase.\n\nThe fragrance of roses, the scent of the earth, the delicacy of flowers and the warmth of the sun upon the skin.\n\nIt was a time to discover the world through every sense, to find greatness in little things and to turn every encounter with nature into an adventure.\n\nGrowing up does not mean abandoning this ability to feel wonder.\n\nThere is a child within every person, waiting for life to regain its fragrance, colour and flavour."
+    },
+    "medium": {
+      "pt": "Óleo sobre tela – impasto",
+      "en": "Oil on canvas – impasto"
+    },
+    "edition": {
+      "pt": "Original – Obra única",
+      "en": "One of a kind"
+    },
+    "sizeIn": [11, 14],
+    "completedAt": "2026-12-15",
+    "frame": {
+      "pt": "Moldura branca",
+      "en": "White frame"
+    },
+    "availability": {
+      "status": "available",
+      "pt": "Disponível para venda",
+      "en": "Available for sale"
+    },
+    "additionalArtwork": true
   }
 ]
