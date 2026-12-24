@@ -1,7 +1,7 @@
 [
   {
     "code": "PTA-2026-001",
-    "image": "https://picsum.photos/seed/passport-art-1/1200/1500",
+    "image": null,
     "title": {
       "pt": "Nossa Senhora do Atlântico",
       "en": "Our Lady of the Atlantic"
@@ -27,7 +27,7 @@
   },
   {
     "code": "PTA-2026-002",
-    "image": "https://picsum.photos/seed/passport-art-2/1200/1500",
+    "image": null,
     "title": {
       "pt": "Papai Noel",
       "en": "Santa Claus"
@@ -53,7 +53,7 @@
   },
   {
     "code": "PTA-2026-003",
-    "image": "https://picsum.photos/seed/passport-art-3/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Amor Não Envelhece",
       "en": "Love Never Grows Old"
@@ -79,7 +79,7 @@
   },
   {
     "code": "PTA-2026-004",
-    "image": "https://picsum.photos/seed/passport-art-4/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Instante de Existir",
       "en": "The Moment of Existing"
@@ -105,7 +105,7 @@
   },
   {
     "code": "PTA-2026-005",
-    "image": "https://picsum.photos/seed/passport-art-5/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Sabor da Infância",
       "en": "The Taste of Childhood"
@@ -131,7 +131,7 @@
   },
   {
     "code": "PTA-2026-006",
-    "image": "https://picsum.photos/seed/passport-art-6/1200/1500",
+    "image": null,
     "title": {
       "pt": "As Mulheres que Vivem em Nós",
       "en": "The Women Who Live Within Us"
@@ -157,7 +157,7 @@
   },
   {
     "code": "PTA-2026-007",
-    "image": "https://picsum.photos/seed/passport-art-7/1200/1500",
+    "image": null,
     "title": {
       "pt": "Um Bolo e Duas Prosas",
       "en": "A Cake and Two Conversations"
@@ -183,7 +183,7 @@
   },
   {
     "code": "PTA-2026-008",
-    "image": "https://picsum.photos/seed/passport-art-8/1200/1500",
+    "image": null,
     "title": {
       "pt": "Sete Fitas, Sete Crianças",
       "en": "Seven Ribbons, Seven Children"
@@ -209,7 +209,7 @@
   },
   {
     "code": "PTA-2026-009",
-    "image": "https://picsum.photos/seed/passport-art-9/1200/1500",
+    "image": null,
     "title": {
       "pt": "HOPE — Esperança",
       "en": "HOPE — The Boy Who Learned to Fish"
@@ -235,7 +235,7 @@
   },
   {
     "code": "PTA-2026-010",
-    "image": "https://picsum.photos/seed/passport-art-10/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Tesouro que Ela Guardava",
       "en": "The Treasure She Kept"
@@ -261,7 +261,7 @@
   },
   {
     "code": "PTA-2026-011",
-    "image": "https://picsum.photos/seed/passport-art-11/1200/1500",
+    "image": null,
     "title": {
       "pt": "Mulheres Colhendo Algodão",
       "en": "Women Picking Cotton"
@@ -287,7 +287,7 @@
   },
   {
     "code": "PTA-2026-012",
-    "image": "https://picsum.photos/seed/passport-art-12/1200/1500",
+    "image": null,
     "title": {
       "pt": "As Mãos que Tecem a Vida",
       "en": "The Hands That Weave Life"
@@ -313,7 +313,7 @@
   },
   {
     "code": "PTA-2026-013",
-    "image": "https://picsum.photos/seed/passport-art-13/1200/1500",
+    "image": null,
     "title": {
       "pt": "Onde a Gratidão Encontrou a Beleza",
       "en": "Where Gratitude Met Beauty — Lake Louise"
@@ -339,7 +339,7 @@
   },
   {
     "code": "PTA-2026-014",
-    "image": "https://picsum.photos/seed/passport-art-14/1200/1500",
+    "image": null,
     "title": {
       "pt": "Anne of Green Gables",
       "en": "Anne of Green Gables"
@@ -365,7 +365,7 @@
   },
   {
     "code": "PTA-2026-015",
-    "image": "https://picsum.photos/seed/passport-art-15/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Carrinho de Rolimã",
       "en": "The Little Wooden Cart"
@@ -391,7 +391,7 @@
   },
   {
     "code": "PTA-2026-016",
-    "image": "https://picsum.photos/seed/passport-art-16/1200/1500",
+    "image": null,
     "title": {
       "pt": "A Professora da Primeira Letra",
       "en": "The Teacher of the First Letters"
@@ -417,7 +417,7 @@
   },
   {
     "code": "PTA-2026-017",
-    "image": "https://picsum.photos/seed/passport-art-17/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Picolé de Domingo",
       "en": "Sunday Popsicles"
@@ -443,7 +443,7 @@
   },
   {
     "code": "PTA-2026-018",
-    "image": "https://picsum.photos/seed/passport-art-18/1200/1500",
+    "image": null,
     "title": {
       "pt": "A Menina do Vestido Amarelo",
       "en": "The Girl in the Yellow Dress"
@@ -469,7 +469,7 @@
   },
   {
     "code": "PTA-2026-019",
-    "image": "https://picsum.photos/seed/passport-art-19/1200/1500",
+    "image": null,
     "title": {
       "pt": "A Menina que Guardava o Sol",
       "en": "The Girl Who Kept the Sun"
@@ -495,7 +495,7 @@
   },
   {
     "code": "PTA-2026-020",
-    "image": "https://picsum.photos/seed/passport-art-20/1200/1500",
+    "image": null,
     "title": {
       "pt": "Ainda Temos um Mar",
       "en": "We Still Have a Sea"
@@ -521,7 +521,7 @@
   },
   {
     "code": "PTA-2026-021",
-    "image": "https://picsum.photos/seed/passport-art-21/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Amor que Transborda",
       "en": "The Love That Overflows"
@@ -547,7 +547,7 @@
   },
   {
     "code": "PTA-2026-022",
-    "image": "https://picsum.photos/seed/passport-art-22/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Pequeno Príncipe e a Raposa",
       "en": "The Little Prince and the Fox"
@@ -576,7 +576,7 @@
   },
   {
     "code": "PTA-2026-023",
-    "image": "https://picsum.photos/seed/passport-art-23/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Circo que Cabia na Praça",
       "en": "The Circus That Fit in the Town Square"
@@ -602,7 +602,7 @@
   },
   {
     "code": "PTA-2026-024",
-    "image": "https://picsum.photos/seed/passport-art-24/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Som que o Tempo Guardou",
       "en": "The Sound That Time Kept"
@@ -628,7 +628,7 @@
   },
   {
     "code": "PTA-2026-025",
-    "image": "https://picsum.photos/seed/passport-art-25/1200/1500",
+    "image": null,
     "title": {
       "pt": "Entre o Periquito e o Blue Jay",
       "en": "Between the Parakeet and the Blue Jay"
@@ -654,7 +654,7 @@
   },
   {
     "code": "PTA-2026-026",
-    "image": "https://picsum.photos/seed/passport-art-26/1200/1500",
+    "image": null,
     "title": {
       "pt": "Os Domingos que Minha Mãe Me Deu",
       "en": "The Sundays My Mother Gave Me"
@@ -680,7 +680,7 @@
   },
   {
     "code": "PTA-2026-027",
-    "image": "https://picsum.photos/seed/passport-art-27/1200/1500",
+    "image": null,
     "title": {
       "pt": "As Marcas do Tempo",
       "en": "The Marks of Time"
@@ -706,7 +706,7 @@
   },
   {
     "code": "PTA-2026-028",
-    "image": "https://picsum.photos/seed/passport-art-28/1200/1500",
+    "image": null,
     "title": {
       "pt": "A Força de Pertencer",
       "en": "The Strength of Belonging"
@@ -732,7 +732,7 @@
   },
   {
     "code": "PTA-2026-029",
-    "image": "https://picsum.photos/seed/passport-art-29/1200/1500",
+    "image": null,
     "title": {
       "pt": "As Pequenas Maravilhas da Vida",
       "en": "The Little Wonders of Life"
@@ -758,7 +758,7 @@
   },
   {
     "code": "PTA-2026-030",
-    "image": "https://picsum.photos/seed/passport-art-30/1200/1500",
+    "image": null,
     "title": {
       "pt": "A Doçura da Curiosidade",
       "en": "The Sweetness of Curiosity"
@@ -784,7 +784,7 @@
   },
   {
     "code": "PTA-2026-031",
-    "image": "https://picsum.photos/seed/passport-art-31/1200/1500",
+    "image": null,
     "title": {
       "pt": "Maluf — O Amor que Não Precisa de Palavras",
       "en": "Maluf — The Love That Needs No Words"
@@ -810,7 +810,7 @@
   },
   {
     "code": "PTA-2026-032",
-    "image": "https://picsum.photos/seed/passport-art-32/1200/1500",
+    "image": null,
     "title": {
       "pt": "Alice",
       "en": "Alice"
@@ -836,7 +836,7 @@
   },
   {
     "code": "PTA-2026-033",
-    "image": "https://picsum.photos/seed/passport-art-33/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Horizonte dos Sonhos",
       "en": "The Horizon of Dreams"
@@ -862,7 +862,7 @@
   },
   {
     "code": "PTA-2026-034",
-    "image": "https://picsum.photos/seed/passport-art-34/1200/1500",
+    "image": null,
     "title": {
       "pt": "Meu Segredo Está na Lua",
       "en": "My Secret Is in the Moon"
@@ -888,7 +888,7 @@
   },
   {
     "code": "PTA-2026-035",
-    "image": "https://picsum.photos/seed/passport-art-35/1200/1500",
+    "image": null,
     "title": {
       "pt": "Floresça Onde Você Está",
       "en": "Bloom Where You Are"
@@ -914,7 +914,7 @@
   },
   {
     "code": "PTA-2026-036",
-    "image": "https://picsum.photos/seed/passport-art-36/1200/1500",
+    "image": null,
     "title": {
       "pt": "Ganbatte — Continue",
       "en": "Ganbatte — Keep Going"
@@ -940,7 +940,7 @@
   },
   {
     "code": "PTA-2026-037",
-    "image": "https://picsum.photos/seed/passport-art-37/1200/1500",
+    "image": null,
     "title": {
       "pt": "Regina",
       "en": "Regina"
@@ -966,7 +966,7 @@
   },
   {
     "code": "PTA-2026-038",
-    "image": "https://picsum.photos/seed/passport-art-38/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Mundo Cabe em Minhas Mãos",
       "en": "The World Fits in My Hands"
@@ -992,7 +992,7 @@
   },
   {
     "code": "PTA-2026-039",
-    "image": "https://picsum.photos/seed/passport-art-39/1200/1500",
+    "image": null,
     "title": {
       "pt": "Onde o Mundo Fica Lá Fora",
       "en": "Where the World Stays Outside"
@@ -1018,7 +1018,7 @@
   },
   {
     "code": "PTA-2026-040",
-    "image": "https://picsum.photos/seed/passport-art-40/1200/1500",
+    "image": null,
     "title": {
       "pt": "A Maravilha de Estar Vivo",
       "en": "The Wonder of Being Alive"
@@ -1044,7 +1044,7 @@
   },
   {
     "code": "PTA-2026-041",
-    "image": "https://picsum.photos/seed/passport-art-41/1200/1500",
+    "image": null,
     "title": {
       "pt": "Toronto — Uma Vida, Uma Escolha, Um Amor",
       "en": "Toronto — One Life, One Choice, One Love"
@@ -1070,7 +1070,7 @@
   },
   {
     "code": "PTA-2026-042",
-    "image": "https://picsum.photos/seed/passport-art-42/1200/1500",
+    "image": null,
     "title": {
       "pt": "Todas as Mulheres",
       "en": "All Women"
@@ -1096,7 +1096,7 @@
   },
   {
     "code": "PTA-2026-043",
-    "image": "https://picsum.photos/seed/passport-art-43/1200/1500",
+    "image": null,
     "title": {
       "pt": "A Alegria de Viver",
       "en": "The Joy of Living"
@@ -1122,7 +1122,7 @@
   },
   {
     "code": "PTA-2026-044",
-    "image": "https://picsum.photos/seed/passport-art-44/1200/1500",
+    "image": null,
     "title": {
       "pt": "A Vida Pede Limonada",
       "en": "Life Calls for Lemonade"
@@ -1148,7 +1148,7 @@
   },
   {
     "code": "PTA-2026-045",
-    "image": "https://picsum.photos/seed/passport-art-45/1200/1500",
+    "image": null,
     "title": {
       "pt": "Libby — Liberdade",
       "en": "Libby — Freedom"
@@ -1174,7 +1174,7 @@
   },
   {
     "code": "PTA-2026-046",
-    "image": "https://picsum.photos/seed/passport-art-46/1200/1500",
+    "image": null,
     "title": {
       "pt": "A Luz que Carregamos",
       "en": "The Light We Carry"
@@ -1200,7 +1200,7 @@
   },
   {
     "code": "PTA-2026-047",
-    "image": "https://picsum.photos/seed/passport-art-47/1200/1500",
+    "image": null,
     "title": {
       "pt": "Oink Oink",
       "en": "Oink Oink"
@@ -1226,7 +1226,7 @@
   },
   {
     "code": "PTA-2026-048",
-    "image": "https://picsum.photos/seed/passport-art-48/1200/1500",
+    "image": null,
     "title": {
       "pt": "O País que Me Abraçou",
       "en": "The Country That Embraced Me"
@@ -1252,7 +1252,7 @@
   },
   {
     "code": "PTA-2026-049",
-    "image": "https://picsum.photos/seed/passport-art-49/1200/1500",
+    "image": null,
     "title": {
       "pt": "A Pintora",
       "en": "The Painter"
@@ -1278,7 +1278,7 @@
   },
   {
     "code": "PTA-2026-050",
-    "image": "https://picsum.photos/seed/passport-art-50/1200/1500",
+    "image": null,
     "title": {
       "pt": "Pequeno Ganso",
       "en": "Little Goose"
@@ -1304,7 +1304,7 @@
   },
   {
     "code": "PTA-2026-051",
-    "image": "https://picsum.photos/seed/passport-art-51/1200/1500",
+    "image": null,
     "title": {
       "pt": "A Semente",
       "en": "The Seed"
@@ -1330,7 +1330,7 @@
   },
   {
     "code": "PTA-2026-052",
-    "image": "https://picsum.photos/seed/passport-art-52/1200/1500",
+    "image": null,
     "title": {
       "pt": "Jesus Cristo",
       "en": "Jesus Christ"
@@ -1356,7 +1356,7 @@
   },
   {
     "code": "PTA-2026-053",
-    "image": "https://picsum.photos/seed/passport-art-50/1200/1500",
+    "image": null,
     "title": {
       "pt": "O Cheiro da Minha Infância",
       "en": "The Scent of My Childhood"
@@ -1375,16 +1375,6 @@
     },
     "sizeIn": [11, 14],
     "completedAt": "2026-12-15",
-    "frame": {
-      "pt": "Moldura branca",
-      "en": "White frame"
-    },
-    "availability": {
-      "status": "available",
-      "pt": "Disponível para venda",
-      "en": "Available for sale"
-    },
-    "additionalArtwork": true,
     "notes": null
   }
 ]
